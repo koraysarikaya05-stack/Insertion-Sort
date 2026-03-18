@@ -17,8 +17,6 @@ Insertion Sort algoritmasının Big-O gösterimi: O(n^2)
 Dizi sıralandıktan sonra şu hali alır: [2, 6, 16, 18, 22, 27]
 Aradığımız sayı olan 18, dizinin ortasında yer almaktadır. Ne en başta (Best Case) ne de en sondadır (Worst Case). Bu nedenle 18 sayısı AVERAGE CASE kapsamına girer.
 
-[7,3,5,8,2,9,4,15,6] dizisinin Selection Sort'a göre ilk 4 adımını yazınız.
-## 2. Proje: Selection Sort
 
 [7, 3, 5, 8, 2, 9, 4, 15, 6] dizisinin Selection Sort'a göre ilk 4 adımı:
 
