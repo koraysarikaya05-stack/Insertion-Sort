@@ -21,6 +21,6 @@ Aradığımız sayı olan 18, dizinin ortasında yer almaktadır. Ne en başta (
 [7, 3, 5, 8, 2, 9, 4, 15, 6] dizisinin Selection Sort'a göre ilk 4 adımı:
 
 1. [2, 3, 5, 8, 7, 9, 4, 15, 6] (En küçük eleman 2 olduğu için 7 ile yer değiştirdi)
-2. [2, 3, 5, 8, 7, 9, 4, 15, 6] (3 zaten en küçük eleman olduğu için yeri değişmedi)
+2. [2, 3, 5, 8, 7, 9, 4, 15, 6] (3 zaten ikiden sonraki en küçük eleman ve doğru yerinde)
 3. [2, 3, 4, 8, 7, 9, 5, 15, 6] (En küçük eleman 4 olduğu için 5 ile yer değiştirdi)
 4. [2, 3, 4, 5, 7, 9, 8, 15, 6] (En küçük eleman 5 olduğu için 8 ile yer değiştirdi)
